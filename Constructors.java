@@ -1,13 +1,13 @@
 package soil;
 
-public class Main {
+public class Constructors {
 	
 	// constructors
 	
 	int modelYear;
 	String modelName;
 	
-	public Main(int year, String name) {
+	public Constructors(int year, String name) {
 		
 		modelYear = year;
 		modelName = name;
@@ -15,7 +15,7 @@ public class Main {
 
 	public static void main(String[] args) {
 		
-		Main myCar = new Main(1969 , "Mustang");
+		Constructors myCar = new Constructors(1969 , "Mustang");
 		
 	System.out.println(myCar.modelYear + " " + myCar.modelName);
 
